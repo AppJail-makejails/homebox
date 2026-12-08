@@ -78,6 +78,9 @@ While in the same directory as the `appjail-director.yml` file, run `appjail-dir
 
 ### Environment (OCI image)
 
+* `HBOX_AUTH_API_KEY_PEPPER` (mandatory): Pepper used to hash API keys.
+* `HBOX_OPTIONS_ALLOW_REGISTRATION` (default: `true`): Allow new users to register. Turn off after creating your account
+* `TZ` (optional): Timezone (filled from the host when left empty)
 * `PGID` (default: `1000`): Equivalent to `PUID` but for the Process Group ID.
 * `PUID` (default: `1000`): Process User ID for the container's main process, allowing you to match the owner of files written to mounted host volumes to your host system's user. Writable volumes are changed based on this environment variable.
 * `UMASK` (default: `0022`): Override default umask setting.
