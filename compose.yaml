@@ -41,7 +41,7 @@ x-daemonless:
           - "true"
           - "false"
       TZ:
-        desc: Timezone (filled from the host when left empty)
+        desc: Timezone (IANA name)
         level: options
         optional: true
       PGID:
