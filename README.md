@@ -78,7 +78,7 @@ While in the same directory as the `appjail-director.yml` file, run `appjail-dir
 
 ### Environment (OCI image)
 
-* `HBOX_AUTH_API_KEY_PEPPER` (mandatory): Pepper used to hash API keys.
+* `HBOX_AUTH_API_KEY_PEPPER` (optional): Pepper used to hash API keys.
 * `HBOX_OPTIONS_ALLOW_REGISTRATION` (default: `true`): Allow new users to register. Turn off after creating your account
 * `TZ` (optional): Timezone (filled from the host when left empty)
 * `PGID` (default: `1000`): Equivalent to `PUID` but for the Process Group ID.
