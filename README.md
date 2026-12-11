@@ -8,7 +8,7 @@ HomeBox is the inventory and organization system built for the Home User! With a
 
 homebox.software
 
-<img src="https://homebox.software/_astro/lilbox.CmeGTiwj_Z1HYzg2.svg" width="30%" height="auto" alt="HomeBox logo">
+<img src="https://raw.githubusercontent.com/sysadminsmedia/homebox/main/frontend/public/favicon.svg" width="30%" height="auto" alt="HomeBox logo">
 
 ## How to use this Makejail
 
